@@ -1,0 +1,12 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.empty {
+  text-align: center;
+  color: #ccc;
+  font-size: 13px;
+  padding: 32px 0;
+}

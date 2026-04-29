@@ -1,0 +1,36 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1.5px solid #f0f0f0;
+}
+
+.btn {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+  border: 1px solid #e0e0e0;
+  background: transparent;
+  color: #888;
+  transition: all 0.15s;
+}
+
+.btn:hover {
+  border-color: #aaa;
+  color: #444;
+}
+
+.btn.active {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
+
+.count {
+  margin-left: auto;
+  font-size: 11px;
+  color: #bbb;
+}

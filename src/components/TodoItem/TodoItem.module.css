@@ -1,0 +1,95 @@
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background: #fff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #eee;
+  transition: border-color 0.15s, opacity 0.15s;
+}
+
+.item.overdue {
+  border-color: #f0c0c0;
+}
+
+.item.done {
+  background: #fafafa;
+  opacity: 0.65;
+}
+
+.handle {
+  color: #ccc;
+  font-size: 16px;
+  cursor: grab;
+  padding-top: 1px;
+  flex-shrink: 0;
+}
+
+.handle:active {
+  cursor: grabbing;
+}
+
+.check {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  accent-color: #111;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+}
+
+.text {
+  font-size: 14px;
+  color: #111;
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+.done .text {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 5px;
+}
+
+.badge {
+  font-size: 11px;
+  padding: 2px 7px;
+  border-radius: 10px;
+}
+
+.high   { background: #ffeaea; color: #e53e3e; }
+.medium { background: #fffbea; color: #d69e2e; }
+.low    { background: #f0fff4; color: #38a169; }
+
+.overdueBadge {
+  font-size: 11px;
+  color: #e53e3e;
+}
+
+.del {
+  background: none;
+  border: none;
+  color: #ccc;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+  padding-top: 1px;
+  transition: color 0.15s;
+}
+
+.del:hover {
+  color: #e53e3e;
+}
